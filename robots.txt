@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://platanusbooks.com/sitemap.xml

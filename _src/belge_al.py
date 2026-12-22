@@ -16,7 +16,7 @@ DEPO = Path(__file__).resolve().parent.parent
 INDEX = DEPO / "index.html"
 DOSYALAR = DEPO / "dosyalar"
 KOPYA = DEPO / "_src" / "belgeler.json"
-TABAN = "https://www.platanusbooks.com/dosyalar/"
+TABAN = "/dosyalar/"   # kök-göreli: www 301 veriyor, canlı adres platanusbooks.com
 BAS, BIT = "<!-- PDF-LISTE-BASLA -->", "<!-- PDF-LISTE-BITIR -->"
 GUVENLI_AD = re.compile(r"^[^/\\\x00-\x1f]{1,150}\.pdf$")
 
@@ -25,7 +25,7 @@ def tohum():
     metin = INDEX.read_text(encoding="utf-8")
     kayitlar = []
     for n, (href, etiket) in enumerate(re.findall(
-            r'<a href="https://www\.platanusbooks\.com/dosyalar/([^"]+)" class="btn-pdf"[^>]*>.*?'
+            r'<a href="(?:https://(?:www\.)?platanusbooks\.com)?/dosyalar/([^"]+)" class="btn-pdf"[^>]*>.*?'
             r'<span class="btn-label">(.*?)</span></a>', metin)):
         baslik = re.sub(r"\s*PDF$", "", html.unescape(etiket)).strip()
         kayitlar.append({"id": f"eski{n:02d}", "baslik": baslik,
