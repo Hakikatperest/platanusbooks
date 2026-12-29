@@ -45,14 +45,14 @@
     "dosya": "x.pdf"
   },
   {
-    "id": "eski08",
-    "baslik": "Yeni Çağ Tarihi",
-    "dosya": "yeni.pdf"
-  },
-  {
     "id": "eski09",
     "baslik": "Lichen Planus",
     "dosya": "lichenplanusson.pdf"
+  },
+  {
+    "id": "eski08",
+    "baslik": "Yeni Çağ Tarihi",
+    "dosya": "yeni.pdf"
   },
   {
     "id": "eski10",
