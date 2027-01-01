@@ -25,11 +25,6 @@
     "dosya": "modern.pdf"
   },
   {
-    "id": "71863ec7cae8",
-    "baslik": "Giysinin Dili",
-    "dosya": "giysinin-dili.pdf"
-  },
-  {
     "id": "eski03",
     "baslik": "Toplumsal Kırılganlık",
     "dosya": "toplumsal.pdf"
@@ -38,6 +33,11 @@
     "id": "eski05",
     "baslik": "Lactic Acid Bacteria Derived",
     "dosya": "lactic.pdf"
+  },
+  {
+    "id": "71863ec7cae8",
+    "baslik": "Giysinin Dili",
+    "dosya": "giysinin-dili.pdf"
   },
   {
     "id": "eski04",
